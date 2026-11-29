@@ -1,6 +1,8 @@
 name: Copy to index
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   copy:
     runs-on: ubuntu-latest
